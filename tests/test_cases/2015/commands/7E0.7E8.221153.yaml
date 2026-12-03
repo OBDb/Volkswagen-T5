@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.221153
+test_cases:
+- expected_values:
+    VOLKSWAGEN_1153_RAW: 0
+    VOLKSWAGEN_EM_TORQ_1: 0.53125
+    VOLKSWAGEN_MIS_2_7E0: 0.17
+  response: '7E8056211530011'
